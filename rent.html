@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrimeRealty - Rent Properties</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- header -->
+     <header>
+        <div class="logo">
+            <img src="./images/log2.jpg" alt="">
+            <h1>primerealty</h1>
+        </div>
+        <div class="uls">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="/HTML-CSS/about.html">About</a></li>
+                <li><a href="/HTML-CSS/service.html">Services</a></li>
+                <li><a href="/HTML-CSS/rent.html">rent</a></li>
+                <li><a href="/HTML-CSS/properties.html">Properties</a></li>
+                <li><a href="/HTML-CSS/contact.html">Contact</a></li>
+            </ul>
+            <button><i class="fa-solid fa-phone"></i>Call Agent</button>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="buy-hero">
+        <div class="hero-content">
+            <h2>Find Your Perfect Rental Home</h2>
+            <p>Discover beautiful apartments, houses, and condos available for rent in prime locations.</p>
+            
+            <div class="search-box">
+                <div class="search-input">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <input type="text" placeholder="Enter city, neighborhood, or ZIP code">
+                </div>
+                <div class="search-input">
+                    <i class="fas fa-dollar-sign"></i>
+                    <input type="text" placeholder="Max monthly budget">
+                </div>
+                <div class="search-input">
+                    <i class="fas fa-bed"></i>
+                    <select>
+                        <option value="">Bedrooms</option>
+                        <option value="1">1 Bedroom</option>
+                        <option value="2">2 Bedrooms</option>
+                        <option value="3">3+ Bedrooms</option>
+                    </select>
+                </div>
+                <button class="search-btn">Search Rentals</button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Featured Properties Section -->
+    <section class="featured-section">
+        <div class="container">
+            <h2 class="section-title">Featured Rental Properties</h2>
+            <p class="section-subtitle">Browse our curated selection of premium rental properties</p>
+            
+         
+            
+            <div class="properties-grid">
+                <!-- Property 1 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Modern Apartment">
+                        <span class="property-type">Apartment</span>
+                        <span class="property-featured">Featured</span>
+                    </div>
+                    <div class="property-details">
+                        <h3>Modern Downtown Apartment</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Downtown, New York</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 2 Beds</span>
+                            <span><i class="fas fa-bath"></i> 2 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 1,200 sqft</span>
+                        </div>
+                        <div class="property-price">
+                            <h4>$2,800 <span>/month</span></h4>
+                            <button class="view-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 2 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=765&q=80" alt="Suburban House">
+                        <span class="property-type">House</span>
+                    </div>
+                    <div class="property-details">
+                        <h3>Suburban Family Home</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Suburbs, Chicago</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 3 Beds</span>
+                            <span><i class="fas fa-bath"></i> 2 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 1,800 sqft</span>
+                        </div>
+                        <div class="property-price">
+                            <h4>$3,200 <span>/month</span></h4>
+                            <button class="view-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 3 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=735&q=80" alt="Luxury Condo">
+                        <span class="property-type">Condo</span>
+                        <span class="property-featured">Featured</span>
+                    </div>
+                    <div class="property-details">
+                        <h3>Luxury Waterfront Condo</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Waterfront, Miami</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 2 Beds</span>
+                            <span><i class="fas fa-bath"></i> 2.5 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 1,500 sqft</span>
+                        </div>
+                        <div class="property-price">
+                            <h4>$4,500 <span>/month</span></h4>
+                            <button class="view-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 4 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=780&q=80" alt="Studio Apartment">
+                        <span class="property-type">Studio</span>
+                    </div>
+                    <div class="property-details">
+                        <h3>Cozy Studio Apartment</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Midtown, Los Angeles</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 1 Bed</span>
+                            <span><i class="fas fa-bath"></i> 1 Bath</span>
+                            <span><i class="fas fa-ruler-combined"></i> 650 sqft</span>
+                        </div>
+                        <div class="property-price">
+                            <h4>$1,850 <span>/month</span></h4>
+                            <button class="view-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 5 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="/images/town.jpg" alt="">
+                        <span class="property-type">Townhouse</span>
+                    </div>
+                    <div class="property-details">
+                        <h3>Modern Townhouse</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Uptown, Dallas</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 3 Beds</span>
+                            <span><i class="fas fa-bath"></i> 2.5 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 1,650 sqft</span>
+                        </div>
+                        <div class="property-price">
+                            <h4>$2,950 <span>/month</span></h4>
+                            <button class="view-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 6 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1171&q=80" alt="Penthouse">
+                        <span class="property-type">Penthouse</span>
+                        <span class="property-featured">Featured</span>
+                    </div>
+                    <div class="property-details">
+                        <h3>Luxury Penthouse</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Financial District, San Francisco</p>
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 4 Beds</span>
+                            <span><i class="fas fa-bath"></i> 3.5 Baths</span>
+                            <span><i class="fas fa-ruler-combined"></i> 3,200 sqft</span>
+                        </div>
+                        <div class="property-price">
+                            <h4>$9,500 <span>/month</span></h4>
+                            <button class="view-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="view-all">
+                <button class="view-all-btn">View All Rental Properties</button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How Renting Works</h2>
+            <p class="section-subtitle">Simple steps to find and secure your rental property</p>
+            
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>1. Search Properties</h3>
+                    <p>Browse our extensive database of rental properties filtered by your preferences.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>2. Schedule Viewing</h3>
+                    <p>Book a viewing with our agents to see properties in person or virtually.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h3>3. Submit Application</h3>
+                    <p>Complete our simple application process with required documentation.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <h3>4. Move In</h3>
+                    <p>Sign the lease agreement and get the keys to your new rental home.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- banner -->
+          <section class="banner">
+        <div class="banner-qoraal">
+        
+        <h1>Need a Custom Solution</h1>
+        <p>Every real estate need is unique let's discuss how we can create 
+            a tailored solution that perfectly fits your requirements and goals.
+        </p>
+        </div>
+        <div class="banner-box">
+            <button><i class="fa-solid fa-headset"></i>Schedule Consultation</button>
+        </div>
+    </section>
+    <!-- footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>PrimeReality</h3>
+                    <p>Founded in 2009, PrimeReality has grown from a small local agency to one of the region's most respected real estate firms. We combine cutting-edge technology with personalized service to deliver exceptional results.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul style="list-style: none; color: #d0d9e8;">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Properties for Sale</a></li>
+                        <li><a href="#">Properties for Rent</a></li>
+                        <li><a href="#">Sell Your Property</a></li>
+                        <li><a href="#">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest property listings and real estate insights.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button>Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 PrimeReality. All rights reserved. | Designed for the modern real estate experience</p>
+            </div>
+        </div>
+    </footer>
+ 
+    
+    
+</body>
+</html>

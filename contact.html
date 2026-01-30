@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>contact</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- header -->
+       <header>
+        <div class="logo">
+            <img src="./images/log2.jpg" alt="">
+            <h1>primerealty</h1>
+        </div>
+        <div class="uls">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="/HTML-CSS/about.html">About</a></li>
+                <li><a href="/HTML-CSS/service.html">Services</a></li>
+                <li><a href="/HTML-CSS/rent.html">rent</a></li>
+                <li><a href="/HTML-CSS/properties.html">Properties</a></li>
+                <li><a href="/HTML-CSS/contact.html">Contact</a></li>
+            </ul>
+            <button><i class="fa-solid fa-phone"></i>Call Agent</button>
+        </div>
+    </header>
+    <!-- Hero Section -->
+    <section class="hero5">
+      <div class="container">
+        <h1>Get In Touch</h1>
+        <p>
+          Ready to find your dream property or sell your current home? Our
+          expert team is here to help you every step of the way.
+        </p>
+         <button class="buf"><i class="fa-solid fa-phone"></i>Call Agent</button>
+      </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+      <div class="main-content">
+        <!-- Contact Information -->
+        <section class="contact-info">
+          <h2>Contact Information</h2>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-phone-alt"></i>
+              </div>
+              <div class="contact-text">
+                <h3>Call Us</h3>
+                <p>(+252) 61222222 REAL</p>
+                <p class="subtext">Available 24/7</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-text">
+                <h3>Email Us</h3>
+                <p>info@primerealty.com</p>
+                <p class="subtext">Quick Response</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-text">
+                <h3>Visit Us</h3>
+                <p>123 Real Estate Ave</p>
+                <p>Downtown Business District</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-clock"></i>
+            </div>
+            <div class="contact-text">
+              <h3>Office Hours</h3>
+              <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+              <p>Saturday: 10:00 AM - 4:00 PM</p>
+              <p>Sunday: By Appointment Only</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section class="contact-form">
+          <h2>Send Us a Message</h2>
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName" class="required">Full Name</label>
+                <input
+                  type="text"
+                  id="fullName"
+                  class="form-control"
+                  placeholder="Your full name"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="email" class="required">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  class="form-control"
+                  placeholder="your@email.com"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  class="form-control"
+                  placeholder="(+252) 61222222"
+                />
+              </div>
+              <div class="form-group">
+                <label for="propertyType">Property Type</label>
+                <select id="propertyType" class="form-control">
+                  <option value="" disabled selected>Select type</option>
+                  <option value="house">House</option>
+                  <option value="apartment">Apartment</option>
+                  <option value="condo">Condo</option>
+                  <option value="commercial">Commercial</option>
+                  <option value="land">Land</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Budget Range</label>
+              <div class="budget-range">
+                <div class="budget-option" data-value="under-200k">
+                  Under $200K
+                </div>
+                <div class="budget-option" data-value="200k-400k">
+                  $200K - $400K
+                </div>
+                <div class="budget-option" data-value="400k-600k">
+                  $400K - $600K
+                </div>
+                <div class="budget-option" data-value="600k-800k">
+                  $600K - $800K
+                </div>
+                <div class="budget-option" data-value="800k-plus">$800K+</div>
+                <div class="budget-option" data-value="not-sure">Not Sure</div>
+              </div>
+              <input type="hidden" id="selectedBudget" name="budget" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                class="form-control"
+                rows="5"
+                placeholder="Tell us about your real estate needs..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Send Message</button>
+          </form>
+        </section>
+      </div>
+    </div>
+    <!-- banner -->
+          <section class="banner">
+        <div class="banner-qoraal">
+        
+        <h1>Need a Custom Solution</h1>
+        <p>Every real estate need is unique let's discuss how we can create 
+            a tailored solution that perfectly fits your requirements and goals.
+        </p>
+        </div>
+        <div class="banner-box">
+            <button><i class="fa-solid fa-headset"></i>Schedule Consultation</button>
+        </div>
+    </section>
+
+        <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>PrimeReality</h3>
+                    <p>Founded in 2009, PrimeReality has grown from a small local agency to one of the region's most respected real estate firms. We combine cutting-edge technology with personalized service to deliver exceptional results.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul style="list-style: none; color: #d0d9e8;">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Properties for Sale</a></li>
+                        <li><a href="#">Properties for Rent</a></li>
+                        <li><a href="#">Sell Your Property</a></li>
+                        <li><a href="#">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest property listings and real estate insights.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button>Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 PrimeReality. All rights reserved. | Designed for the modern real estate experience</p>
+            </div>
+        </div>
+    </footer>
+  </body>
+</html>
